@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/login.css">
+</head>
+<body>
+    <div class="login">
+        <h3><img src="" alt="">XXX金融后台管理系统</h3>
+        <ul class="nav nav-tabs" id="myTab" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="home-tab" data-bs-toggle="tab" data-bs-target="#home-tab-pane" type="button" role="tab" aria-controls="home-tab-pane" aria-selected="true">用户名登录</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="profile-tab" data-bs-toggle="tab" data-bs-target="#profile-tab-pane" type="button" role="tab" aria-controls="profile-tab-pane" aria-selected="false">手机号登录</button>
+            </li>
+
+        </ul>
+        <div class="tab-content" id="myTabContent">
+            <div class="tab-pane fade show active" id="home-tab-pane" role="tabpanel" aria-labelledby="home-tab" tabindex="0">
+                <div class="mb-3">
+                    <label for="username" class="form-label">用户名</label>
+                    <input type="text" class="form-control" id="username" placeholder="请输入用户名" value="" 680069001>
+                    <div id="userHelp" class="form-text">*用户名要在2-12位之间</div>
+                </div>
+                <div class="mb-3">
+                    <label for="password" class="form-label">密码</label>
+                    <input type="password" class="form-control" id="password" placeholder="请输入密码" value="66666666">
+                    <div id="passwordHelpBlock" class="form-text">*密码要在6-18位之间</div>
+                </div>
+                <div class="mb-3 yzm">
+                    <input type="text" class="form-control" id="code" placeholder="请输入验证码">
+                    <button class="btn btn-primary btn-dx">获取验证码</button>
+                    <span class="tel-yz">请输入正确的验证码</span>
+                </div>
+                <div class="mb-3 form-check">
+                    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                    <label for="exampleCheck1" class="form-check-label">我同意以上协议。</label>
+                </div>
+                <div class="d-grid gap-2">
+                    <button type="submit" class="btn btn-primary btn-login">用户名登录</button>
+                </div>
+            </div>
+            <div class="tab-pane fade" id="profile-tab-pane" role="tabpanel" aria-labelledby="profile-tab" tabindex="0">
+                <div class="mb-3">
+                    <label for="tel" class="form-label">手机号</label>
+                    <input type="text" class="form-control" id="tel" placeholder="请输入手机号" value="13710001000">
+                    <div id="telHelp" class="form-text">*手机号要符合规范</div>
+                </div>
+                <div class="mb-3 yzm">
+                    <input type="text" class="form-control" id="tel-code" placeholder="请输入验证码">
+                    <button class="btn btn-primary btn-dx">获取验证码</button>
+                    <span class="tel-yz">请输入正确的验证码</span>
+                </div>
+                <div class="d-grid gap-2">
+                    <button type="submit" class="btn btn-primary btn-tel">手机号登录</button>
+                </div>
+            </div>
+            <div class="alert alert-success alert-dismissible fade show mask" role="alert">
+                <strong>登录成功</strong>
+            </div>
+            <!-- 粒子特效 -->
+             <div id="particles-js"></div>
+        </div>
+    </div>
+
+    <script src="http://cdn.bootcdn.net/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/login.js"></script>
+    <script src="./js/particles.min.js"></script>
+    <script src="./js/lz.js"></script>
+</body>
+
+</html>

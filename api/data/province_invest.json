@@ -1,0 +1,202 @@
+[
+    {
+        "id": 1,
+        "province": "北京",
+        "invest_amount": 12500000,
+        "invest_users": 1280,
+        "avg_yield": "6.8%",
+        "main_type": "股票",
+        "growth_rate": "12.5%",
+        "update_time": "2025-11-03 10:25:00"
+    },
+    {
+        "id": 2,
+        "province": "上海",
+        "invest_amount": 9800000,
+        "invest_users": 1125,
+        "avg_yield": "7.2%",
+        "main_type": "基金",
+        "growth_rate": "10.3%",
+        "update_time": "2025-11-03 10:25:00"
+    },
+    {
+        "id": 3,
+        "province": "广东",
+        "invest_amount": 15300000,
+        "invest_users": 1890,
+        "avg_yield": "7.0%",
+        "main_type": "混合型理财",
+        "growth_rate": "15.8%",
+        "update_time": "2025-11-03 10:25:00"
+    },
+    {
+        "id": 4,
+        "province": "浙江",
+        "invest_amount": 9600000,
+        "invest_users": 1020,
+        "avg_yield": "6.5%",
+        "main_type": "债券",
+        "growth_rate": "9.1%",
+        "update_time": "2025-11-03 10:25:00"
+    },
+    {
+        "id": 5,
+        "province": "江苏",
+        "invest_amount": 11400000,
+        "invest_users": 1350,
+        "avg_yield": "7.4%",
+        "main_type": "基金",
+        "growth_rate": "13.0%",
+        "update_time": "2025-11-03 10:25:00"
+    },
+    {
+        "id": 6,
+        "province": "山东",
+        "invest_amount": 7200000,
+        "invest_users": 890,
+        "avg_yield": "6.2%",
+        "main_type": "股票",
+        "growth_rate": "8.5%",
+        "update_time": "2025-11-03 10:25:00"
+    },
+    {
+        "id": 7,
+        "province": "四川",
+        "invest_amount": 6700000,
+        "invest_users": 870,
+        "avg_yield": "6.9%",
+        "main_type": "基金",
+        "growth_rate": "9.8%",
+        "update_time": "2025-11-03 10:25:00"
+    },
+    {
+        "id": 8,
+        "province": "河南",
+        "invest_amount": 5900000,
+        "invest_users": 750,
+        "avg_yield": "6.0%",
+        "main_type": "债券",
+        "growth_rate": "7.2%",
+        "update_time": "2025-11-03 10:25:00"
+    },
+    {
+        "id": 9,
+        "province": "湖北",
+        "invest_amount": 6400000,
+        "invest_users": 810,
+        "avg_yield": "6.7%",
+        "main_type": "基金",
+        "growth_rate": "8.9%",
+        "update_time": "2025-11-03 10:25:00"
+    },
+    {
+        "id": 10,
+        "province": "湖南",
+        "invest_amount": 5800000,
+        "invest_users": 730,
+        "avg_yield": "6.4%",
+        "main_type": "混合型理财",
+        "growth_rate": "7.6%",
+        "update_time": "2025-11-03 10:25:00"
+    },
+    {
+        "id": 11,
+        "province": "重庆",
+        "invest_amount": 4300000,
+        "invest_users": 560,
+        "avg_yield": "6.3%",
+        "main_type": "基金",
+        "growth_rate": "6.4%",
+        "update_time": "2025-11-03 10:25:00"
+    },
+    {
+        "id": 12,
+        "province": "福建",
+        "invest_amount": 5000000,
+        "invest_users": 610,
+        "avg_yield": "6.5%",
+        "main_type": "基金",
+        "growth_rate": "7.8%",
+        "update_time": "2025-11-03 10:25:00"
+    },
+    {
+        "id": 13,
+        "province": "陕西",
+        "invest_amount": 4400000,
+        "invest_users": 520,
+        "avg_yield": "6.1%",
+        "main_type": "债券",
+        "growth_rate": "6.2%",
+        "update_time": "2025-11-03 10:25:00"
+    },
+    {
+        "id": 14,
+        "province": "辽宁",
+        "invest_amount": 3900000,
+        "invest_users": 460,
+        "avg_yield": "6.0%",
+        "main_type": "股票",
+        "growth_rate": "5.8%",
+        "update_time": "2025-11-03 10:25:00"
+    },
+    {
+        "id": 15,
+        "province": "安徽",
+        "invest_amount": 4200000,
+        "invest_users": 500,
+        "avg_yield": "6.3%",
+        "main_type": "基金",
+        "growth_rate": "6.9%",
+        "update_time": "2025-11-03 10:25:00"
+    },
+    {
+        "id": 16,
+        "province": "河北",
+        "invest_amount": 3700000,
+        "invest_users": 440,
+        "avg_yield": "5.9%",
+        "main_type": "债券",
+        "growth_rate": "5.3%",
+        "update_time": "2025-11-03 10:25:00"
+    },
+    {
+        "id": 17,
+        "province": "黑龙江",
+        "invest_amount": 3100000,
+        "invest_users": 370,
+        "avg_yield": "5.8%",
+        "main_type": "债券",
+        "growth_rate": "4.9%",
+        "update_time": "2025-11-03 10:25:00"
+    },
+    {
+        "id": 18,
+        "province": "云南",
+        "invest_amount": 3500000,
+        "invest_users": 410,
+        "avg_yield": "6.1%",
+        "main_type": "混合型理财",
+        "growth_rate": "6.1%",
+        "update_time": "2025-11-03 10:25:00"
+    },
+    {
+        "id": 19,
+        "province": "广西",
+        "invest_amount": 3300000,
+        "invest_users": 390,
+        "avg_yield": "6.0%",
+        "main_type": "基金",
+        "growth_rate": "5.8%",
+        "update_time": "2025-11-03 10:25:00"
+    },
+    {
+        "id": 20,
+        "province": "天津",
+        "invest_amount": 3600000,
+        "invest_users": 420,
+        "avg_yield": "6.3%",
+        "main_type": "基金",
+        "growth_rate": "6.5%",
+        "update_time": "2025-11-03 10:25:00"
+    }
+]

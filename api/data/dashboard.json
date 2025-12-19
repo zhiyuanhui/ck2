@@ -1,0 +1,22 @@
+{
+    "profit_loss": 168900.75,
+    "profit_rate": 7.82,
+    "potential_investors": 256,
+    "intended_investors": 183,
+    "pending_review_investors": 45,
+    "under_review_investors": 32,
+    "approved_investors": 410,
+    "new_investors_today": 18,
+    "update_time": "2025-11-03 18:40:00",
+    "unit": {
+        "profit_loss": "元",
+        "profit_rate": "%",
+        "investors": "人"
+    },
+    "trend": {
+        "profit_last_week": 152000.00,
+        "profit_this_week": 168900.75,
+        "rate_change": "+11.1%",
+        "investor_growth": "+5.6%"
+    }
+}

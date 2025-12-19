@@ -1,0 +1,55 @@
+        body {overflow: hidden;}
+        .login {
+            width: 500px;
+            height: 480px;
+            padding: 15px;
+            margin: 150px auto;
+            border: 2px solid #0080ff;
+            border-radius: 10px;
+            background-color: grey;
+        }
+        .login h3 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        .login h3 img {
+            width: 32px;
+        }
+        .login div .form-text {
+            opacity: 0;
+        }
+        .mask {
+            position: fixed;
+            top: 80px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: none;
+        }
+        .yzm {
+            display: flex;
+            justify-content: space-between;
+        }
+        .yzm .form-control {
+            width: 50%;
+        }
+        .yzm .codeHelp,.yzm .tel-yz{
+            font-size: 12px;
+            line-height: 35px;
+            opacity: 0;
+        }
+        #particles-js {
+            width: 100vw;
+            height: 100vh;
+            position: fixed;
+            left: 0;
+            top: 0;
+            background-color: #07305a;
+            z-index: -1;
+        }
+        .nav .nav-item {
+            width: 50%;
+        }
+        .nav .nav-item .nav-link {
+            width: 100%;
+        }

@@ -1,0 +1,232 @@
+        header {
+            width: 100vw;
+            height: 10vh;
+            background-color: #07354e;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+        }
+        header h3 {
+            color: #fff;
+            font-size: 24px;
+        }
+        header h3 img {
+            width: 30px;
+        }
+        header div {
+            display: flex;
+        }
+        header div button {
+            margin: 0 10px;
+        }
+        header div div {
+            margin-left: 30px;
+            font-size: 14px;
+        }
+        header div div img {
+            margin-right: 10px;
+        }
+        header div div span {
+            color: #fff;
+        }
+        header div div span b {
+            color: greenyellow;
+        }
+        main {
+            display: flex;
+        }
+        main .left {
+            width: 13vw;
+            height: 90vh;
+            background-color: #07354e;
+        }
+        main .left .left-item{
+            padding: 0 20px;
+            height: 52px;
+            line-height: 52px;
+        }
+        main .left .accordion-item{
+            background-color: #07354e;
+            color: #fff;
+        }
+        main .left .accordion-item a{
+            text-decoration: none;
+            color: #fff;
+        }
+        main .left .accordion-item h2 button{
+            background-color: #07354e;
+            color: #fff;
+        }
+        main .left .accordion-item h2 button::after{
+            color: #fff;
+            background-color: #fff;
+        }
+
+        main .right {
+            width: 87vw;
+            height: 90vh;
+            background-color: #fff;
+            overflow: auto;
+        }
+        main .right nav{
+            background-color: #eee;
+            padding: 10px;
+        }
+        main .right nav ol{
+            margin: 0;
+        }
+        main .right .eight ul{
+            display: flex;
+            justify-content: space-evenly;
+            list-style: none;
+            padding: 0;
+            margin-top: 15px;
+        }
+        main .right .eight ul li{
+            width: 11%;
+            height: 100px;
+            background-color: orange;
+            padding: 30px 0;
+            font-size: 14px;
+            text-align: center;
+            border-radius: 15px;
+            color: #fff;
+        }
+        main .right .eight ul li:nth-child(2n){
+            background-color: pink;
+        }
+        main .right .echarts{
+            display: flex;
+            padding: 20px;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        main .right .echarts>div{
+            width: 46%;
+            height: 400px;
+        }
+        main .right .user-table{
+            padding: 15px;
+        }
+        main .right .user-table table{
+            border: 1px solid #ddd;
+        }
+        main .right nav{
+            background-color: #fff;
+        }
+
+        /* 个人信息页面 */
+        main .right .my {
+            padding: 30px 20px;
+        }
+        main .right .my ul{
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: space-between;
+        }
+        main .right .my .my-user li{
+            height: 180px;
+            border: 1px solid #ddd;
+            padding: 15px;
+        }
+        main .right .my .my-user li:nth-child(1){
+            width: 14%;
+            text-align: center;
+        }
+        main .right .my .my-user li:nth-child(1) img{
+            border-radius: 50%;
+            margin-bottom: 8px;
+        }
+        main .right .my .my-user li:nth-child(2){
+            width: 19%;
+        }
+        main .right .my .my-user li:nth-child(2) p{
+            margin: 0;
+        }
+        main .right .my .my-user li:nth-child(3){
+            width: 39%;
+        }
+        main .right .my .my-user li:nth-child(3) div{
+            margin: 30px 0;
+            display: flex;
+        }
+        main .right .my .my-user li:nth-child(3) div button{
+            margin-left: 30px;
+        }
+        main .right .my .my-user li:nth-child(4){
+            width: 24%;
+        }
+        main .right .my .my-user li:nth-child(4) .fans{
+            display: flex;
+            justify-content: space-evenly;
+            margin: 15px 0;
+        }
+        main .right .my .my-user li:nth-child(4) .fans a{
+            display: block;
+            width: 100px;
+            text-align: center;
+            text-decoration: none;
+        }
+        main .right .my .my-user li:nth-child(4) .fans a b{
+            display: block;
+            color: darkred;
+        }
+
+        main .right .my .my-money li{
+            width: 24%;
+            height: 220px;
+            border: 1px solid #ddd;
+            padding: 15px;
+            text-align: center;
+        }
+        main .right .my .my-money li h5{
+            margin: 15px 0;
+        }
+        main .right .my .my-money li p{
+            margin: 35px 0;
+        }
+        main .right .my .my-money li p b{
+            color: darkred;
+        }
+
+        main .right .my .my-server{
+            padding: 0 25px;
+        }
+        main .right .my .my-server li{
+            width: 18%;
+            height: 50px;
+            border: 1px solid #07bce5;
+            text-align: center;
+            line-height: 50px;
+            font-weight: bold;
+            font-size: 18px;
+            color: orange;
+        }
+        
+        main .right .my .my-user .my-name{
+            font-size: 14px;
+        }
+        main .right .my .my-user .my-name p{
+            /* 强制不换行 超出部分隐藏 把隐藏部分改成... */
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        main .right table{
+            border: 1px solid #ddd;
+        }
+        main .right >div{
+            padding: 20px;
+        }
+
+        /* 用户列表页面 */
+        main .right nav{
+            background-color: #fff;
+        }
+        /* 资金流水样式 */
+        main .right .trans-filter{
+            display: flex;
+            justify-content: space-between;
+        }

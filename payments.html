@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="http://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+<body>
+    <header>
+        <h3><img src="" alt="">XXX金融后台管理系统</h3>
+        <div>
+            <button type="button" class="btn btn-outline-light position-relative">
+                <i class="bi bi-text-indent-right"></i>
+                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                    6
+                    <span class="visually-hidden">unread messages</span>
+                </span>
+            </button>
+            <button type="button" class="btn btn-outline-light position-relative">
+                <i class="bi bi-text-indent-right"></i>
+                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                    12
+                    <span class="visually-hidden">unread messages</span>
+                </span>
+            </button>
+            <button type="button" class="btn btn-outline-light position-relative">
+                <i class="bi bi-text-indent-right"></i>
+                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                    34
+                    <span class="visually-hidden">unread messages</span>
+                </span>
+            </button>
+            <div>
+                <img src="" alt="">
+                <span>欢迎<br><b>XXX</b></span>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="left">
+            <div class="accordion accordion-flush" id="accordionFlushExample">
+                <div class="accordion-item left-item">
+                    <i class="bi bi-text-indent-right"><a href="./index.html">首页</a></i>
+                </div>
+                <div class="accordion-item left-item">
+                    <i class="bi bi-text-indent-right"><a href="./userlist.html">用户列表</a></i>
+                </div>
+                <div class="accordion-item left-item">
+                    <i class="bi bi-text-indent-right"><a href="./message.html">信息列表</a></i>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="flush-headingOne">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                            <i class="bi bi-text-indent-right"></i>信息管理
+                        </button>
+                    </h2>
+                    <div id="flush-collapseOne" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
+                        <div class="left-item"><a href="./my.html">个人信息</a></div>
+                        <div class="left-item"><a href="">修改信息</a></div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="flush-headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                            <i class="bi bi-text-indent-right"></i>资金管理
+                        </button>
+                    </h2>
+                    <div id="flush-collapseTwo" class="accordion-collapse collapse" aria-labelledby="flush-headingTwo"
+                        data-bs-parent="#accordionFlushExample">
+                        <div class="left-item"><a href="./transactions.html">资金流水</a></div>
+                        <div class="left-item"><a href="./payments.html">支付单据</a></div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="flush-headingThree">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+                            <i class="bi bi-text-indent-right"></i>投资管理
+                        </button>
+                    </h2>
+                    <div id="flush-collapseThree" class="accordion-collapse collapse" aria-labelledby="flush-headingThree" data-bs-parent="#accordionFlushExample">
+                        <div class="left-item"><a href="">股票产品</a></div>
+                        <div class="left-item"><a href="">基金产品</a></div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="flush-headingFour">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseFour" aria-expanded="false" aria-controls="flush-collapseFour">
+                        <i class="bi bi-text-indent-right"></i>资金数据
+                    </button>
+                    </h2>
+                    <div id="flush-collapseFour" class="accordion-collapse collapse" aria-labelledby="flush-collapseFour" data-bs-parent="#accordionFlushExample">
+                        <div class="left-item"><a href="./province.html">省份投资</a></div>
+                        <div class="left-item"><a href="./region.html">区域投资</a></div>
+                        <div class="left-item"><a href="./invest.html">投资分布</a></div>
+                        <div class="left-item"><a href="./project.html">项目分布</a></div>
+                        <div class="left-item"><a href="./income.html">收支统计</a></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="right">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item active" aria-current="page">
+                        <i class="bi bi-text-indent-right"></i>首页
+                    </li>
+                    <li class="breadcrumb-item active" aria-current="page">
+                        <i class="bi bi-text-indent-right"></i>资金管理
+                    </li>
+                    <li class="breadcrumb-item active" aria-current="page">
+                        支付单据
+                    </li>
+                </ol>
+            </nav>
+            <div class="trans-filter">
+                <div>
+                    <label for="">支付单号</label>
+                    <input type="text">
+                    <button class="btn btn-primary">筛选</button>
+                    <button class="btn btn-danger">删除</button>
+                </div>
+            </div>
+            <div class="trans-table">
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th scope="col"><input type="checkbox"></th>
+                            <th scope="col">支付单号</th>
+                            <th scope="col">订单金额</th>
+                            <th scope="col">收益金额</th>
+                            <th scope="col">支付项目</th>
+                            <th scope="col">下单时间</th>
+                            <th scope="col">支付状态</th>
+                            <th scope="col">备注</th>
+                        </tr>
+                    </thead>
+                    <tbody class="trans-tb"></tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/axios.min.js"></script>
+    <!-- <script src="./js/echarts.js"></script> -->
+    <script src="./js/getdata.js"></script>
+    <!-- <script src="./js/index.js"></script> -->
+    <script>
+        http.get("/payments").then(res=>{
+            console.log(res);
+            if(res.status==200){
+                for(let i in res.data.list){
+                    document.querySelector(".trans-tb").innerHTML+=`
+                    <tr>
+                        <td><input type="checkbox"></td>
+                        <td>${res.data.list[i].order_no}</td>
+                        <td>${res.data.list[i].order_amount}</td>
+                        <td>${res.data.list[i].profit_amount}</td>
+                        <td>${res.data.list[i].project_name}</td>
+                        <td>${res.data.list[i].order_time}</td>
+                        <td>${res.data.list[i].status}</td>
+                        <td>${res.data.list[i].remark}</td>
+                    </tr>          
+                `
+                }
+            }
+        })
+    </script>
+</body>
+</html>

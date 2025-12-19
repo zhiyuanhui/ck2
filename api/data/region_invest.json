@@ -1,0 +1,90 @@
+[
+    {
+        "id": 1,
+        "region": "华东区",
+        "invest_amount": 46200000,
+        "invest_users": 5230,
+        "avg_yield": "7.0%",
+        "main_products": ["基金", "股票", "债券"],
+        "growth_rate": "11.8%",
+        "top_provinces": ["上海", "江苏", "浙江"],
+        "update_time": "2025-11-03 11:00:00"
+    },
+    {
+        "id": 2,
+        "region": "华北区",
+        "invest_amount": 38600000,
+        "invest_users": 4680,
+        "avg_yield": "6.6%",
+        "main_products": ["股票", "混合型理财", "债券"],
+        "growth_rate": "9.3%",
+        "top_provinces": ["北京", "天津", "河北"],
+        "update_time": "2025-11-03 11:00:00"
+    },
+    {
+        "id": 3,
+        "region": "华南区",
+        "invest_amount": 41500000,
+        "invest_users": 5010,
+        "avg_yield": "7.2%",
+        "main_products": ["基金", "数字货币", "混合型理财"],
+        "growth_rate": "12.6%",
+        "top_provinces": ["广东", "广西", "海南"],
+        "update_time": "2025-11-03 11:00:00"
+    },
+    {
+        "id": 4,
+        "region": "华中区",
+        "invest_amount": 27800000,
+        "invest_users": 3120,
+        "avg_yield": "6.5%",
+        "main_products": ["基金", "债券", "股票"],
+        "growth_rate": "8.7%",
+        "top_provinces": ["湖北", "湖南", "河南"],
+        "update_time": "2025-11-03 11:00:00"
+    },
+    {
+        "id": 5,
+        "region": "西南区",
+        "invest_amount": 24500000,
+        "invest_users": 2790,
+        "avg_yield": "6.8%",
+        "main_products": ["基金", "混合型理财", "债券"],
+        "growth_rate": "9.9%",
+        "top_provinces": ["四川", "重庆", "云南"],
+        "update_time": "2025-11-03 11:00:00"
+    },
+    {
+        "id": 6,
+        "region": "西北区",
+        "invest_amount": 18200000,
+        "invest_users": 2010,
+        "avg_yield": "6.2%",
+        "main_products": ["债券", "基金"],
+        "growth_rate": "7.1%",
+        "top_provinces": ["陕西", "甘肃", "宁夏"],
+        "update_time": "2025-11-03 11:00:00"
+    },
+    {
+        "id": 7,
+        "region": "东北区",
+        "invest_amount": 15500000,
+        "invest_users": 1760,
+        "avg_yield": "6.0%",
+        "main_products": ["债券", "股票"],
+        "growth_rate": "5.8%",
+        "top_provinces": ["辽宁", "吉林", "黑龙江"],
+        "update_time": "2025-11-03 11:00:00"
+    },
+    {
+        "id": 8,
+        "region": "港澳台地区",
+        "invest_amount": 9900000,
+        "invest_users": 980,
+        "avg_yield": "7.4%",
+        "main_products": ["数字货币", "境外基金"],
+        "growth_rate": "10.4%",
+        "top_provinces": ["香港", "澳门", "台湾"],
+        "update_time": "2025-11-03 11:00:00"
+    }
+]

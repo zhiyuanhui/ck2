@@ -1,0 +1,37 @@
+[
+    {
+        "project_name": "新能源发展基金",
+        "invest_amount": 15500000,
+        "invest_users": 1300,
+        "avg_yield": "7.8%",
+        "growth_rate": "10.2%"
+    },
+    {
+        "project_name": "智能制造专项",
+        "invest_amount": 13200000,
+        "invest_users": 1120,
+        "avg_yield": "7.3%",
+        "growth_rate": "9.5%"
+    },
+    {
+        "project_name": "医疗健康计划",
+        "invest_amount": 11800000,
+        "invest_users": 970,
+        "avg_yield": "6.9%",
+        "growth_rate": "8.8%"
+    },
+    {
+        "project_name": "数字科技创新",
+        "invest_amount": 14500000,
+        "invest_users": 1050,
+        "avg_yield": "7.5%",
+        "growth_rate": "10.8%"
+    },
+    {
+        "project_name": "绿色能源债券",
+        "invest_amount": 9600000,
+        "invest_users": 820,
+        "avg_yield": "6.5%",
+        "growth_rate": "7.6%"
+    }
+]

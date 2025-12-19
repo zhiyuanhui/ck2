@@ -1,0 +1,38 @@
+[
+    {
+        "is_in_serving": true,
+        "description": "首页轮播",
+        "title": "大数据金融",
+        "link": "#",
+        "image_url": "/images/banner/c1.jpg",
+        "icon_url": "",
+        "title_color": ""
+    },
+    {
+        "is_in_serving": true,
+        "description": "首页轮播",
+        "title": "大数据金融",
+        "link": "#",
+        "image_url": "/images/banner/c2.jpg",
+        "icon_url": "",
+        "title_color": ""
+    },
+    {
+        "is_in_serving": true,
+        "description": "首页轮播",
+        "title": "大数据金融",
+        "link": "#",
+        "image_url": "/images/banner/c3.jpg",
+        "icon_url": "",
+        "title_color": ""
+    },
+    {
+        "is_in_serving": true,
+        "description": "首页轮播",
+        "title": "大数据金融",
+        "link": "#",
+        "image_url": "/images/banner/c4.jpg",
+        "icon_url": "",
+        "title_color": ""
+    }
+]

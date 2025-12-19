@@ -1,0 +1,44 @@
+[
+    {
+        "date": "2025-10-28",
+        "income": 1580000,
+        "expense": 1220000,
+        "net_profit": 360000
+    },
+    {
+        "date": "2025-10-29",
+        "income": 1760000,
+        "expense": 1380000,
+        "net_profit": 380000
+    },
+    {
+        "date": "2025-10-30",
+        "income": 1640000,
+        "expense": 1290000,
+        "net_profit": 350000
+    },
+    {
+        "date": "2025-10-31",
+        "income": 1820000,
+        "expense": 1440000,
+        "net_profit": 380000
+    },
+    {
+        "date": "2025-11-01",
+        "income": 1940000,
+        "expense": 1570000,
+        "net_profit": 370000
+    },
+    {
+        "date": "2025-11-02",
+        "income": 2010000,
+        "expense": 1610000,
+        "net_profit": 400000
+    },
+    {
+        "date": "2025-11-03",
+        "income": 2150000,
+        "expense": 1680000,
+        "net_profit": 470000
+    }
+]
